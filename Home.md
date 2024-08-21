@@ -5,6 +5,7 @@ Here you'll find the versioning of the UML diagram, which is related to the proj
 If you want to see it clearly, we invited you to clone the repository and stay on **docs** branch for a better UX about the UML.
 
 UML generated on August 21st, 2024 at 18:55.
-![image](https://github.com/user-attachments/assets/ec096bd6-55fc-4012-b565-23451563fc73)
+![Library Management System](https://github.com/user-attachments/assets/fbb01f09-1a79-4c4d-bfc7-cb5d0987e94e)
+
 
 
